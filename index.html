@@ -5,8 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#141414">
-<meta name="description" content="Portofolio Moch. Salman Al Fariz">
-<title>Salman — Project Portfolio</title>
+<meta name="description" content="Portofolio pembelajaran Moch. Salman Al Fariz. Proyek mengacu pada tutorial, dokumentasi, dan bantuan AI.">
+<title>Salman — Learning Project Portfolio</title>
 
 <style>
 :root {
@@ -78,7 +78,38 @@ button { font: inherit; }
   font-weight: bold;
 }
 
-.catalog { padding: 43px 6% 70px; }
+/* PROJECT LEARNING DISCLOSURE */
+
+.learning-note {
+  padding: 22px 8% 0;
+  background: var(--bg);
+}
+
+.learning-note-box {
+  padding: 17px 20px;
+  border: 1px solid #414141;
+  border-left: 4px solid var(--red);
+  border-radius: 5px;
+  background: linear-gradient(110deg, #202020, #191919);
+}
+
+.learning-note-label {
+  margin-bottom: 6px;
+  color: #ff7278;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.learning-note-box p {
+  margin: 0;
+  max-width: 1050px;
+  color: #dedede;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.catalog { padding: 35px 6% 70px; }
 
 .section-heading {
   display: flex;
@@ -462,21 +493,35 @@ button { font: inherit; }
 <body>
 
 <section class="hero" id="home">
-  <div class="hero-label">PERSONAL PROJECT PORTFOLIO</div>
+  <div class="hero-label">LEARNING PROJECT PORTFOLIO</div>
   <h1>Moch. Salman<br><span>Al Fariz.</span></h1>
   <p>
-    Kumpulan proyek game development dan machine learning.
-    Klik poster untuk melihat detail setiap proyek.
+    Kumpulan proyek pembelajaran di bidang game development dan machine learning.
+    Proyek-proyek ini menjadi bagian dari proses belajar dengan referensi tutorial,
+    dokumentasi, contoh kode, dan bantuan AI.
   </p>
   <a class="hero-button" href="#projects">Jelajahi Proyek ↓</a>
+</section>
+
+<section class="learning-note" aria-label="Catatan transparansi proyek">
+  <div class="learning-note-box">
+    <div class="learning-note-label">CATATAN TRANSPARANSI</div>
+    <p>
+      Semua proyek di halaman ini merupakan proyek pembelajaran. Dalam prosesnya,
+      saya merujuk tutorial, dokumentasi, contoh kode, serta menggunakan bantuan
+      AI seperti ChatGPT. Saya tidak mengklaim seluruh ide atau implementasi dibuat
+      sepenuhnya dari nol. Fokus proyek-proyek ini adalah belajar, mencoba,
+      memahami alur kerja, dan mengembangkan kemampuan secara bertahap.
+    </p>
+  </div>
 </section>
 
 <main>
 
 <section class="catalog" id="projects">
   <div class="section-heading">
-    <h2>Proyek pilihan</h2>
-    <p>3 proyek · Game development dan machine learning</p>
+    <h2>Proyek pembelajaran</h2>
+    <p>3 proyek · Tutorial, dokumentasi, eksperimen, dan bantuan AI</p>
   </div>
 
   <div class="filters">
@@ -493,7 +538,7 @@ button { font: inherit; }
         <div class="poster-shade"></div>
         <span class="poster-number">01 / GAME</span>
         <span class="poster-info">
-          <span class="poster-category">SOLO PROJECT</span>
+          <span class="poster-category">LEARNING PROJECT</span>
           <span class="poster-title">Tower Defense</span>
           <span class="poster-subtitle">Unity · C#</span>
           <span class="poster-open">LIHAT DETAIL +</span>
@@ -501,7 +546,7 @@ button { font: inherit; }
       </button>
       <div class="poster-meta">
         <h3>Tower Defense</h3>
-        <p>Game development · Solo project</p>
+        <p>Game development · Guided learning project</p>
       </div>
     </article>
 
@@ -511,7 +556,7 @@ button { font: inherit; }
         <div class="poster-shade"></div>
         <span class="poster-number">02 / AI & ML</span>
         <span class="poster-info">
-          <span class="poster-category">COMPLETED PROJECT</span>
+          <span class="poster-category">GUIDED LEARNING PROJECT</span>
           <span class="poster-title">MNIST Classification</span>
           <span class="poster-subtitle">PyTorch · CNN · 98.82%</span>
           <span class="poster-open">LIHAT DETAIL +</span>
@@ -519,7 +564,7 @@ button { font: inherit; }
       </button>
       <div class="poster-meta">
         <h3>MNIST Handwritten Digit Classification</h3>
-        <p>Computer vision · Completed learning project</p>
+        <p>Computer vision · Tutorial-guided learning project</p>
       </div>
     </article>
 
@@ -529,7 +574,7 @@ button { font: inherit; }
         <div class="poster-shade"></div>
         <span class="poster-number">03 / AI & ML</span>
         <span class="poster-info">
-          <span class="poster-category">LEARNING PROJECT</span>
+          <span class="poster-category">TUTORIAL-BASED LEARNING</span>
           <span class="poster-title">Rice Classification</span>
           <span class="poster-subtitle">Python · PyTorch</span>
           <span class="poster-open">LIHAT DETAIL +</span>
@@ -577,7 +622,7 @@ button { font: inherit; }
       <h2 id="dialogTitle"></h2>
       <p class="dialog-description" id="dialogDescription"></p>
 
-      <h3>Apa yang dikerjakan?</h3>
+      <h3>Materi yang dipelajari & dicoba</h3>
       <ul class="dialog-features" id="dialogFeatures"></ul>
 
       <h3>Teknologi</h3>
@@ -596,7 +641,7 @@ const projectDetails = {
     kicker: "01 / GAME DEVELOPMENT",
     title: "Tower Defense",
     description:
-      "Game tower defense yang dikembangkan secara mandiri menggunakan Unity dan C#. Pemain mempertahankan base dari gelombang musuh dengan menempatkan dan meng-upgrade tower.",
+      "Proyek pembelajaran game tower defense menggunakan Unity dan C#. Dalam prosesnya, saya merujuk tutorial, dokumentasi, contoh implementasi, dan bantuan AI seperti ChatGPT untuk mempelajari alur kerja serta sistem gameplay.",
 
     features: [
       "Sistem tower dan serangan.",
@@ -610,7 +655,7 @@ const projectDetails = {
     technologies: ["Unity", "C#", "Gameplay Systems"],
 
     status:
-      "Solo project. Seluruh pengembangan dikerjakan secara mandiri.",
+      "Learning project. Implementasi dipelajari dan dicoba dengan merujuk tutorial, dokumentasi, serta bantuan AI; bukan klaim bahwa seluruh sistem dibuat dari nol.",
 
     links: [
       {
@@ -629,7 +674,7 @@ const projectDetails = {
     title: "MNIST Handwritten Digit Classification",
 
     description:
-      "Implementasi Convolutional Neural Network (CNN) bergaya LeNet untuk mengklasifikasikan gambar angka tulisan tangan menggunakan dataset MNIST dan PyTorch. Model dilatih selama 40 epoch dan dievaluasi menggunakan confusion matrix.",
+      "Proyek pembelajaran computer vision untuk memahami penggunaan Convolutional Neural Network (CNN) bergaya LeNet pada dataset MNIST dengan PyTorch. Proses pengerjaan merujuk tutorial, dokumentasi, contoh kode, dan bantuan AI seperti ChatGPT.",
 
     features: [
       "Memuat dataset MNIST menggunakan Torchvision.",
@@ -654,7 +699,7 @@ const projectDetails = {
     ],
 
     status:
-      "Completed Learning Project. Akurasi validasi terbaik mencapai 98.82% pada epoch ke-11. Confusion matrix menunjukkan 9.882 prediksi benar dari 10.000 sampel. Contoh inference memprediksi angka 6 dengan confidence 89.75%.",
+      "Completed learning project dengan referensi tutorial, dokumentasi, dan bantuan AI. Akurasi validasi terbaik mencapai 98.82% pada epoch ke-11. Confusion matrix menunjukkan 9.882 prediksi benar dari 10.000 sampel. Contoh inference memprediksi angka 6 dengan confidence 89.75%.
 
     links: [
       {
@@ -669,7 +714,7 @@ const projectDetails = {
     title: "Rice Classification",
 
     description:
-      "Proyek pembelajaran klasifikasi jenis beras berdasarkan karakteristik numerik dataset untuk memahami alur machine learning pada data tabular.",
+      "Proyek pembelajaran klasifikasi jenis beras berdasarkan karakteristik numerik dataset untuk memahami alur machine learning pada data tabular. Pengerjaan merujuk tutorial, dokumentasi, contoh kode, dan bantuan AI seperti ChatGPT.",
 
     features: [
       "Membaca dan memeriksa dataset menggunakan Pandas.",
@@ -688,7 +733,7 @@ const projectDetails = {
     ],
 
     status:
-      "Learning project berbasis tutorial. Pemahaman kode dan evaluasi masih terus dikembangkan.",
+      "Learning project berbasis tutorial dan bantuan AI seperti ChatGPT. Pemahaman kode dan evaluasi masih terus dikembangkan.",
 
     links: [
       {
